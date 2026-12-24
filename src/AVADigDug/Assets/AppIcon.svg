@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- AVADigDug's icon: a cut-away of layered earth under a strip of grass and sky, a dark tunnel winding down
+       through it, a grey rock teetering over the tunnel and a spade planted in the grass. The source of AppIcon.ico,
+       AppIcon.png and AppIcon.icns: run make-icons.sh after changing it. AppIcon-small.svg is the same picture with
+       fewer, heavier shapes, for 24 px and under. -->
+  <defs>
+    <radialGradient id="rock" cx="0.35" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#d8d8e0"/>
+      <stop offset="1" stop-color="#5a5a68"/>
+    </radialGradient>
+    <clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="52"/></clipPath>
+  </defs>
+  <g clip-path="url(#tile)">
+    <rect x="0" y="0" width="256" height="70" fill="#6ec8f4"/>
+    <rect x="0" y="62" width="256" height="18" fill="#48b030"/>
+    <rect x="0" y="80" width="256" height="50" fill="#f0b040"/>
+    <rect x="0" y="130" width="256" height="44" fill="#d87828"/>
+    <rect x="0" y="174" width="256" height="40" fill="#b04a20"/>
+    <rect x="0" y="214" width="256" height="42" fill="#7a2c18"/>
+    <!-- pebbles in the layers -->
+    <g fill="#000" fill-opacity="0.18">
+      <circle cx="40" cy="104" r="5"/><circle cx="214" cy="96" r="4"/><circle cx="200" cy="150" r="5"/>
+      <circle cx="36" cy="196" r="5"/><circle cx="222" cy="232" r="5"/><circle cx="60" cy="150" r="4"/>
+    </g>
+    <!-- the tunnel -->
+    <path d="M150 80 V120 Q150 144 126 144 H86 Q62 144 62 168 V184 Q62 204 86 204 H230" fill="none" stroke="#1a0c08" stroke-width="30" stroke-linejoin="round"/>
+  </g>
+  <!-- the rock, about to drop into the tunnel -->
+  <ellipse cx="106" cy="114" rx="32" ry="26" fill="url(#rock)" stroke="#1e1e26" stroke-width="5"/>
+  <path d="M118 92 L112 104 L122 112 L114 124" fill="none" stroke="#3a3a46" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="94" cy="104" rx="10" ry="6" fill="#fff" fill-opacity="0.35"/>
+  <path d="M74 150 L78 162 M106 150 V164 M138 150 L134 162" stroke="#f4f0d0" stroke-width="5" stroke-linecap="round"/>
+  <!-- the spade in the grass -->
+  <g stroke="#1a1008" stroke-width="5" stroke-linejoin="round">
+    <rect x="196" y="16" width="34" height="12" rx="6" fill="#c89a5a"/>
+    <rect x="207" y="24" width="12" height="42" fill="#c89a5a"/>
+    <path d="M196 62 H230 V82 Q230 96 213 102 Q196 96 196 82 Z" fill="#b8c0cc"/>
+  </g>
+  <rect x="8.5" y="8.5" width="239" height="239" rx="51.5" fill="none" stroke="#ffe0a0" stroke-opacity="0.6" stroke-width="5"/>
+</svg>
